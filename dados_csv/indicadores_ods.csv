@@ -1,6 +1,6 @@
 ﻿Campus,N_chamados_total,N_infra_critica,Tempo_medio_resolucao_dias,Taxa_resolucao_no_prazo,N_criticos_alta,N_em_espaco_coletivo,Densidade_chamados_por_1000m2,Razao_preventiva_corretiva,Valor_total_gasto_R$,N_chamados_repetidos
-Campus Jorge Amado,4018,1203,,,0,323,0,1133,6212787.29,0
+Campus Jorge Amado,4029,1204,,,0,323,0,0.281,6212787.29,0
 Campus Maria Felipa - Jequié,12,3,,,0,0,0,0,0,0
-Campus Paulo Freire,4038,1215,,,0,434,0,1284,3191771.77,0
-Campus Sosígenes Costa,4320,1296,,,0,446,0,1382,8662395.68,0
-Reitoria,2484,804,,,0,56,0,700,2213598.68,0
+Campus Paulo Freire,4056,1218,,,0,435,0,0.317,3192828.44,0
+Campus Sosígenes Costa,4332,1296,,,0,449,0,0.319,8662395.68,0
+Reitoria,2486,804,,,0,56,0,0.282,2213598.68,0
